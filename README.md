@@ -1,5 +1,12 @@
-<h1 align="center">hi, i'm emily 👾</h1>
-<p align="center">
+<div align="center">
+
+```text
+ _     _     _                             _ _
+| |__ (_)   (_) _ __ ___     ___ _ __ ___ (_) |_   _ 
+| '_ \| |   | || '_ ` _ \   / _ \ '_ ` _ \| | | | | | ฅ^>ω<^ฅ
+| | | | |   | || | | | | | |  __/ | | | | | | | |_| |
+|_| |_|_|   |_||_| |_| |_|  \___|_| |_| |_|_|_|\__, |
+                                               |___/
   <strong>computer science @ USF</strong> · backend & automation · building things that are fun to use
 </p>
 
@@ -10,13 +17,13 @@
 
 ---
 
-### about me
-- 💻 Junior CS student at the **University of South Florida** (Tampa, FL)
-- 🛠️ Recently built cross-platform **PowerShell Core** automation scripts for **VCF Operations: TAM Management Pack** (serving thousands of users)
-- 🏆 **Winner @ HackJam '26** with *Bull Run Campus Quest* (a *Minecraft*-inspired campus navigation app)
-- 📚 Currently diving into Data Structures, Automata Theory, and Computer Logic & Design
-
+###𐃆 ˒˒₍^- -^₎~ about me
+junior studying computer science @ usf
+i like building backend tools, automating boring workflows,
+and making projects that are actually fun to use.
+currently learning: data structures · automata theory · computer logic & design
 ### tech stack
+
 <p>
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/PowerShell_Core-5391FE?style=flat-square&logo=powershell&logoColor=white" />
