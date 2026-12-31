@@ -9,10 +9,8 @@
                                                              |___/ 
 </pre>
 
-<p><code>ฅ^>ω<^ฅ</code></p>
-
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&duration=3200&pause=1000&color=E8B4BC&center=true&vCenter=true&width=460&lines=cs+%40+usf+%E2%80%A2+tampa%2C+fl;backend+%26+systems+automation;powershell+core+%E2%80%A2+c+%E2%80%A2+linux;building+cute+%26+useful+things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&duration=3200&pause=1000&color=E8B4BC&center=true&vCenter=true&width=460&lines=cs+%40+usf+%E2%80%A2+tampa%2C+fl;backend+%26+systems+automation;powershell+core+%E2%80%A2+c+%E2%80%A2+linux;building+%26+useful+things" alt="Typing SVG" />
 </p>
 
 <p>
