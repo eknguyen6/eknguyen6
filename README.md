@@ -29,7 +29,6 @@
 
 ### featured projects
 - **🎮 Bull Run Campus Quest** *(HackJam '26 Winner)* — *Minecraft*-styled interactive USF campus navigation web app with category-coded landmarks and pop-up achievements.
-- **⚙️ ASCII Stream Transformer** *(C)* — Text-processing utility built with pointer arithmetic, dynamic memory allocation, and file I/O.
 - **📚 [study-planner-api](https://github.com/eknguyen6/study-planner-api)** — Backend API project for study planning.
 - **🌐 [emily-website](https://github.com/eknguyen6/emily-website)** — Personal portfolio site.
 
