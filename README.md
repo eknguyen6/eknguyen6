@@ -38,7 +38,6 @@ i like building backend tools, automating boring workflows, and making projects 
 
 ### ≽₍^_ ‸ _ ^₎≼⟆ selected work
 - **[bull run campus quest](https://github.com/ericparker675/bull-run-campus-quest)** — *hackjam '26 winner* · minecraft-inspired usf campus map w/ fog-of-war & achievements
-- **[study-planner-api](https://github.com/eknguyen6/study-planner-api)** — backend api for study planning
 - **[emily-website](https://github.com/eknguyen6/emily-website)** — personal portfolio site
 
 ---
